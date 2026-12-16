@@ -126,15 +126,15 @@
 </h3>
 
 <blockquote title="Total lines">
-  ∑ Soma dos repositórios: <strong>7.336.934 linhas</strong>
+  ∑ Soma dos repositórios: <strong>7.338.298 linhas</strong>
 </blockquote>
 
 <h4 title="Lines added and removed across repositories in the last 10 days">
   📝 Linhas nos últimos 10 dias
 </h4>
 
-- `spsp-plus`: Δ **+13.790** linhas (∑ **5.058.429**)  
-  └── + 20.073 | - 6.283
+- `spsp-plus`: Δ **+15.154** linhas (∑ **5.059.793**)  
+  └── + 21.869 | - 6.715
 - `spsp-site`: Δ **+0** linhas (∑ **1.894.425**)  
   └── + 0 | - 0
 - `hybrid-codebase`: Δ **+6.486** linhas (∑ **323.038**)  
