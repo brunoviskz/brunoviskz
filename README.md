@@ -122,25 +122,25 @@
 
 <!-- MATRIX-START -->
 <h3 title="Aggregated codebase size and recent evolution snapshot">
-  🟩 A Matrix <small>(Ref. 20/12/2026)</small>
+  🟩 A Matrix <small>(Ref. 21/12/2026)</small>
 </h3>
 
 <blockquote title="Total lines">
-  ∑ Soma dos repositórios: <strong>7.341.839 linhas</strong>
+  ∑ Soma dos repositórios: <strong>7.342.311 linhas</strong>
 </blockquote>
 
 <h4 title="Lines added and removed across repositories in the last 10 days">
   📝 Linhas nos últimos 10 dias
 </h4>
 
-- `spsp-plus`: Δ **+7.918** linhas (∑ **5.060.605**)  
-  └── + 13.038 | - 5.120
+- `spsp-plus`: Δ **+7.136** linhas (∑ **5.061.071**)  
+  └── + 12.066 | - 4.930
 - `spsp-site`: Δ **+0** linhas (∑ **1.894.425**)  
   └── + 0 | - 0
-- `hybrid-codebase`: Δ **+6.721** linhas (∑ **325.767**)  
-  └── + 11.201 | - 4.480
-- `spsp-protheus`: Δ **+747** linhas (∑ **44.817**)  
-  └── + 1.029 | - 282
+- `hybrid-codebase`: Δ **+4.847** linhas (∑ **325.773**)  
+  └── + 8.484 | - 3.637
+- `spsp-protheus`: Δ **+579** linhas (∑ **44.817**)  
+  └── + 944 | - 365
 - `spsp-plus-app`: Δ **+0** linhas (∑ **16.225**)  
   └── + 0 | - 0
 
