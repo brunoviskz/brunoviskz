@@ -35,14 +35,6 @@ jobs:
           token: ${{ secrets.MATRIX_TOKEN }}
           fetch-depth: 0
 
-      - name: Checkout spsp-plus-app
-        uses: actions/checkout@v4
-        with:
-          repository: brunoviskz/spsp-plus-app
-          path: spsp-plus-app
-          token: ${{ secrets.MATRIX_TOKEN }}
-          fetch-depth: 0
-
       - name: Checkout spsp-protheus
         uses: actions/checkout@v4
         with:
@@ -80,7 +72,6 @@ jobs:
             --repos \
               hybrid-codebase \
               spsp-plus \
-              spsp-plus-app \
               spsp-protheus \
               spsp-site \
             --changes \
