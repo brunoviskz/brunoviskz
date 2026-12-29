@@ -54,7 +54,7 @@ jobs:
       - name: Checkout spsp-site
         uses: actions/checkout@v4
         with:
-          repository: SPSP-Desenvolvimento/SITE
+          repository: brunoviskz/spsp-site
           path: spsp-site
           token: ${{ secrets.MATRIX_TOKEN }}
           fetch-depth: 0
